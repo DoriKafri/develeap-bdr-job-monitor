@@ -2823,12 +2823,153 @@ function toggleUserDropdown(e){e.stopPropagation();var d=document.getElementById
 document.addEventListener('click',function(){var d=document.getElementById('userDropdown');if(d)d.classList.remove('open');});
 
 // ===== DATA =====
-let LAST_UPDATED = "2026-11-28T23:24:47Z";
-let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15102, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 79, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 59, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 994, "error": ""}];
+let LAST_UPDATED = "2026-11-29T16:20:55Z";
+let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15074, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 230, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 66, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 2769, "error": ""}];
 let DEVELEAP_CUSTOMERS = ["Akamai","Alzai","Amsalem Tours","Apester","Aqua","Armo","Automarky","Beacon Security","Bluespine","Bond","BYON","Cal","Cellebrite","Cellosign","Checkin Travels","Checkpoint","Cibus","CitrusX","Cloudzone","Ctera","Curated-ai","CyberArk","CyberRidge","Cylus","DriveTech","Edwards","eXLGx","Ezbob","Flexor","Foretellix","Grain Finance","Hyp","Imagry","Infinpoint","Inuitive","Isracard","Jedify","Legion","Linx security","Matrix","Megureit","Mobileye","Monday.com","N2WS","Ness","NetNut","Networx","Nuvo cares","Odysight","OwlDuet","Per-me","Philips","Planet9","Plus500","PrettyDamnQuick","Proceed","ProofPoint","Puzzlesoft","R.R Systems","Redis","Redwood","RSI","Scytale","Sightec","Simplex3d","SkyCash","Solidus","Tactile","TailorMed","Transmit Security","Tufin","Vcita","Verifood","Vorlon","XMCyber","Zafran","Zerto","Zimark"];
 let DEVELEAP_PAST_CUSTOMERS = ["AppsFlyer","Autodesk","Blink Aid","BridgeOver","Carebox","Checkmarx","Civ Robotics","CurveTech","Elmodis","Empathy","Evogene","Fireblocks","Gloat","Harmonic","Hexagon","Honeywell","InfluenceAI","JFrog","Knostic","LedderTech","mPrest","NeoTech","Nintex","NSO","OwnPlay","Pillar Security","RapidAPI","Rapyd","Revelator","Sentrycs","Verbit","WalkMe"];
 
 let ALL_JOBS = [
+  {
+    "id": "041ecc61",
+    "title": "Cloud Fin Ops | PDF",
+    "subtitle": "\"AWS Cloud Financial Management Guide.\" Amazon Web Services. Winser, Ross ... Teams to Succeed with Cloud Cost Optimization.\" Gartner, July 23, 2020.",
+    "company": "Cloud Fin Ops",
+    "companyIndustry": "",
+    "location": "Israel",
+    "locationSlug": "israel",
+    "source": "other",
+    "sourceUrl": "https://www.scribd.com/document/734653274/Cloud-Fin-Ops",
+    "category": "finops",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "\"AWS Cloud Financial Management Guide.\" Amazon Web Services. Winser, Ross ... Teams to Succeed with Cloud Cost Optimization.\" Gartner, July 23, 2020.",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "https://www.google.com/s2/favicons?domain=cloudfinops.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29"
+  },
+  {
+    "id": "37ee407c",
+    "title": "Backend Infrastructure Team (Cortex)",
+    "subtitle": "Senior DevOps Engineer - Backend Infrastructure Team (Cortex) Tel Aviv-Yafo, Israel Product. At Palo Alto Networks®, solving real-world problems",
+    "company": "Unknown",
+    "companyIndustry": "",
+    "location": "Tel Aviv",
+    "locationSlug": "tel-aviv",
+    "source": "indeed",
+    "sourceUrl": "https://il.indeed.com/viewjob?jk=4719eee5f2cabe64",
+    "category": "devops",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "Senior DevOps Engineer - Backend Infrastructure Team (Cortex) Tel Aviv-Yafo, Israel Product. At Palo Alto Networks®, solving real-world problems",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29"
+  },
+  {
+    "id": "a53863eb",
+    "title": "Splunk Solutions Engineer",
+    "subtitle": "Meet the team. Splunk, a Cisco company, is building a resilient digital world with an end-to-end platform designed for hybrid, multi-cloud environments.",
+    "company": "Meet the team",
+    "companyIndustry": "",
+    "location": "Hybrid",
+    "locationSlug": "hybrid",
+    "source": "indeed",
+    "sourceUrl": "https://il.indeed.com/viewjob?jk=f64ab2a6c50072dd",
+    "category": "cloud",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "Meet the team. Splunk, a Cisco company, is building a resilient digital world with an end-to-end platform designed for hybrid, multi-cloud environments.",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "https://www.google.com/s2/favicons?domain=meettheteam.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29"
+  },
+  {
+    "id": "b5ba5ff1",
+    "title": "Senior Machine Learning Engineer @ Riskified",
+    "subtitle": "Riskified - Tel Aviv. 0 days ago via Greenhouse API (active listing).",
+    "company": "Riskified",
+    "companyIndustry": "",
+    "location": "Tel Aviv",
+    "locationSlug": "tel-aviv",
+    "source": "other",
+    "sourceUrl": "https://www.riskified.com/careers/job-description/?gh_jid=8957965002",
+    "category": "ai",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "Riskified - Tel Aviv. 0 days ago via Greenhouse API (active listing).",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "https://www.google.com/s2/favicons?domain=riskified.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29"
+  },
+  {
+    "id": "6df6c6a5",
+    "title": "Data Engineer @ Appsflyer",
+    "subtitle": "Appsflyer - Herzliya. 0 days ago via Greenhouse API (active listing).",
+    "company": "Appsflyer",
+    "companyIndustry": "",
+    "location": "Herzliya",
+    "locationSlug": "herzliya",
+    "source": "other",
+    "sourceUrl": "https://careers.appsflyer.com/jobs/position/8964692002?gh_jid=8964692002",
+    "category": "data",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": true,
+    "description": "Appsflyer - Herzliya. 0 days ago via Greenhouse API (active listing).",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "https://www.google.com/s2/favicons?domain=appsflyer.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29"
+  },
+  {
+    "id": "790d603d",
+    "title": "Senior DevOps Engineer",
+    "subtitle": "",
+    "company": "AppCard",
+    "companyIndustry": "",
+    "location": "Hod HaSharon, Israel",
+    "locationSlug": "hod-hasharon,-israel",
+    "source": "linkedin",
+    "sourceUrl": "https://www.linkedin.com/jobs/view/4379860956/",
+    "category": "devops",
+    "posted": "2026-11-29",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "",
+    "skills": [],
+    "stakeholders": [
+      {
+        "name": "Yair Goldfinger",
+        "title": "CEO & Founder",
+        "linkedin": "https://www.linkedin.com/in/yairgoldfinger/",
+        "source": "LinkedIn",
+        "email": ""
+      }
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=appcard.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-11-29",
+    "_manual": true
+  },
   {
     "id": "fb4ec01c",
     "title": "Senior Devops Engineer @ Transmit Security",
@@ -3069,7 +3210,7 @@ let ALL_JOBS = [
     "sourceUrl": "https://www.youtube.com/watch?v=wxdFi1ueH2Y",
     "category": "finops",
     "posted": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "isDeveleapCustomer": false,
     "isPastCustomer": false,
     "description": "AWS Cloud Economics Explained | Free Tier, Pricing Models & Cost Savings | AWS Exam Preparation · Comments.",
@@ -3091,7 +3232,7 @@ let ALL_JOBS = [
     "sourceUrl": "https://careers.appsflyer.com/jobs/position/8695882002?gh_jid=8695882002",
     "category": "platform",
     "posted": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "isDeveleapCustomer": false,
     "isPastCustomer": true,
     "description": "Appsflyer - Herzliya. 0 days ago via Greenhouse API (active listing).",
@@ -3113,7 +3254,7 @@ let ALL_JOBS = [
     "sourceUrl": "https://www.linkedin.com/jobs/view/4342809696/",
     "category": "devops",
     "posted": "2026-11-28",
-    "isNew": true,
+    "isNew": false,
     "isDeveleapCustomer": false,
     "isPastCustomer": false,
     "description": "",
@@ -3466,7 +3607,7 @@ let ALL_JOBS = [
     "id": "6e7eafd2",
     "title": "Senior DevOps Engineer - AI for Security Team",
     "subtitle": "Senior DevOps Engineer - AI for Security Team. Lenovo. ·. 3.8. פרטי המשרה. פרטי השכר לא סופקו. יפו, מחוז תל אביב. תיאור משרה מלא. General Information. Req #.",
-    "company": "Unknown",
+    "company": "Lenovo",
     "companyIndustry": "",
     "location": "Israel",
     "locationSlug": "israel",
@@ -3480,7 +3621,7 @@ let ALL_JOBS = [
     "description": "Senior DevOps Engineer - AI for Security Team. Lenovo. ·. 3.8. פרטי המשרה. פרטי השכר לא סופקו. יפו, מחוז תל אביב. תיאור משרה מלא. General Information. Req #.",
     "skills": [],
     "stakeholders": [],
-    "logo": "https://www.google.com/s2/favicons?domain=aiforsecurityteam.com&sz=128",
+    "logo": "https://www.google.com/s2/favicons?domain=lenovo.com&sz=128",
     "ftsJobUrl": "",
     "_first_seen": "2026-11-23"
   },
@@ -4226,7 +4367,7 @@ let ALL_JOBS = [
     "id": "fa981edd",
     "title": "AI Engineer (Gen AI) - Cloud Team",
     "subtitle": "AI Engineer (Gen AI) - Cloud Team Lenovo. Career area: Research/Development Country/Region: Israel State:",
-    "company": "Unknown",
+    "company": "AI Engineer (Gen AI) - Cloud Team Lenovo",
     "companyIndustry": "",
     "location": "Israel",
     "locationSlug": "israel",
@@ -4240,7 +4381,7 @@ let ALL_JOBS = [
     "description": "AI Engineer (Gen AI) - Cloud Team Lenovo. Career area: Research/Development Country/Region: Israel State:",
     "skills": [],
     "stakeholders": [],
-    "logo": "https://www.google.com/s2/favicons?domain=cloudteam.com&sz=128",
+    "logo": "https://www.google.com/s2/favicons?domain=aiengineergenaicloudteamlenovo.com&sz=128",
     "ftsJobUrl": "",
     "_first_seen": "2026-11-16"
   },
@@ -4613,124 +4754,6 @@ let ALL_JOBS = [
     "logo": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128",
     "ftsJobUrl": "",
     "_first_seen": "2026-11-15"
-  },
-  {
-    "id": "6ba091f0",
-    "title": "Big Data Engineer @ Similarweb",
-    "subtitle": "Similarweb - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "company": "SimilarWeb",
-    "companyIndustry": "",
-    "location": "Tel Aviv",
-    "locationSlug": "tel-aviv",
-    "source": "greenhouse",
-    "sourceUrl": "https://job-boards.greenhouse.io/similarweb/jobs/7972320",
-    "category": "data",
-    "posted": "2026-11-14",
-    "isNew": false,
-    "isDeveleapCustomer": false,
-    "isPastCustomer": true,
-    "description": "Similarweb - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "skills": [],
-    "stakeholders": [
-      {
-        "name": "Ron Asher",
-        "title": "CTO",
-        "linkedin": "https://www.linkedin.com/in/ronasher/",
-        "source": "LinkedIn",
-        "email": "ron.asher@similarweb.com"
-      },
-      {
-        "name": "Or Offer",
-        "title": "CEO",
-        "linkedin": "https://www.linkedin.com/in/oroffer/",
-        "source": "LinkedIn",
-        "email": "or.offer@similarweb.com"
-      }
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=similarweb.com&sz=128",
-    "ftsJobUrl": "",
-    "_first_seen": "2026-11-14"
-  },
-  {
-    "id": "42228fdb",
-    "title": "Site Reliability Engineer, Traffic Infrastructure @ Taboola",
-    "subtitle": "Taboola - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "company": "Taboola",
-    "companyIndustry": "",
-    "location": "Tel Aviv",
-    "locationSlug": "tel-aviv",
-    "source": "other",
-    "sourceUrl": "https://www.taboola.com/careers/job/8200807?gh_jid=8200807",
-    "category": "sre",
-    "posted": "2026-11-14",
-    "isNew": false,
-    "isDeveleapCustomer": false,
-    "isPastCustomer": false,
-    "description": "Taboola - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "skills": [],
-    "stakeholders": [
-      {
-        "name": "Tal Sliwowicz",
-        "title": "Senior VP R&D - Infrastructure",
-        "linkedin": "https://www.linkedin.com/in/talsliwowicz/",
-        "source": "LinkedIn",
-        "email": "tal@taboola.com"
-      },
-      {
-        "name": "Lior Golan",
-        "title": "CTO",
-        "linkedin": "https://www.linkedin.com/in/liorgolan/",
-        "source": "LinkedIn",
-        "email": "lior.golan@taboola.com"
-      },
-      {
-        "name": "Anjali Oldfield",
-        "title": "Head of HR, EMEA & APAC",
-        "linkedin": "https://www.linkedin.com/in/anjalioldfield/",
-        "source": "LinkedIn",
-        "email": "anjali@taboola.com"
-      }
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=taboola.com&sz=128",
-    "ftsJobUrl": "",
-    "_first_seen": "2026-11-14"
-  },
-  {
-    "id": "7d1dc6ce",
-    "title": "Senior Data Engineer – Applied ML @ Similarweb",
-    "subtitle": "Similarweb - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "company": "SimilarWeb",
-    "companyIndustry": "",
-    "location": "Tel Aviv",
-    "locationSlug": "tel-aviv",
-    "source": "greenhouse",
-    "sourceUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8239378",
-    "category": "data",
-    "posted": "2026-11-14",
-    "isNew": false,
-    "isDeveleapCustomer": false,
-    "isPastCustomer": true,
-    "description": "Similarweb - Tel Aviv, Israel. 0 days ago via Greenhouse API (active listing).",
-    "skills": [],
-    "stakeholders": [
-      {
-        "name": "Ron Asher",
-        "title": "CTO",
-        "linkedin": "https://www.linkedin.com/in/ronasher/",
-        "source": "LinkedIn",
-        "email": "ron.asher@similarweb.com"
-      },
-      {
-        "name": "Or Offer",
-        "title": "CEO",
-        "linkedin": "https://www.linkedin.com/in/oroffer/",
-        "source": "LinkedIn",
-        "email": "or.offer@similarweb.com"
-      }
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=similarweb.com&sz=128",
-    "ftsJobUrl": "",
-    "_first_seen": "2026-11-14"
   }
 ];
 // ===== SORTING & COLUMN FILTERING STATE =====
