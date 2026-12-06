@@ -236,6 +236,7 @@
     "unknown|||staff researcher, security infra developer",
     "unknown|||staff product manager, data platform",
     "unknown|||staff ml hw modelling engineer",
+    "unknown|||staff devops engineer (secrets manager)",
     "unknown|||staff devops engineer (cortex research)",
     "unknown|||staff data platform engineer",
     "unknown|||staff data engineer (data & ai solutions)",
@@ -295,11 +296,13 @@
     "unknown|||senior software engineer (secure agentic ai)",
     "unknown|||senior software engineer (secure agentic ai - be'er sheva)",
     "unknown|||senior software engineer (cortex cloud)",
+    "unknown|||senior software development engineer, machine learning",
     "unknown|||senior software development engineer (aws ml)",
     "unknown|||senior software backend engineer - redis cloud",
     "unknown|||senior site reliability engineer (cortex)",
     "unknown|||senior security engineer",
     "unknown|||senior secops engineer",
+    "unknown|||senior red team ai security engineer",
     "unknown|||senior principal devops engineer (cortex cloud)",
     "unknown|||senior principal consultant, devops engineer!",
     "unknown|||senior principal consultant, ai engineer!",
@@ -1199,6 +1202,7 @@
     "lerner's post|||ai engineer at lerner's post",
     "lenovo|||platform engineer - ai security team",
     "lenovo|||devops engineer - ai security team",
+    "lenovo|||ai red platform team lead - ai security team",
     "lendbuzz|||cloud engineer team lead",
     "lendbuzz|||cloud engineer",
     "lemonade|||senior backend engineer - platform",
@@ -3589,7 +3593,11 @@
     "riskified|||senior machine learning engineer @ riskified": "2026-11-29T16:20:18.672919+00:00",
     "unknown|||principal devops engineer (cortex)": "2026-12-02T02:49:38.530466+00:00",
     "shukshuk|||shukshuk - finops engineer, tel aviv - \u05e9\u05d5\u05e7\u05e9\u05d5\u05e7": "2026-12-05T16:24:02.771409+00:00",
-    "viz.ai|||senior devsecops engineer, \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1 - \u05e9\u05d5\u05e7\u05e9\u05d5\u05e7": "2026-12-05T16:24:02.771409+00:00"
+    "viz.ai|||senior devsecops engineer, \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1 - \u05e9\u05d5\u05e7\u05e9\u05d5\u05e7": "2026-12-05T16:24:02.771409+00:00",
+    "unknown|||staff devops engineer (secrets manager)": "2026-12-06T16:26:47.463618+00:00",
+    "lenovo|||ai red platform team lead - ai security team": "2026-12-06T16:26:47.463618+00:00",
+    "unknown|||senior software development engineer, machine learning": "2026-12-06T16:26:47.463618+00:00",
+    "unknown|||senior red team ai security engineer": "2026-12-06T16:26:47.463618+00:00"
   },
-  "updated": "2026-12-05T23:36:46.359165+00:00"
+  "updated": "2026-12-06T16:26:47.520677+00:00"
 }
