@@ -457,6 +457,7 @@
     "unknown|||devsecops engineer",
     "unknown|||devops team leader, israel",
     "unknown|||devops team leader",
+    "unknown|||devops team lead tel aviv, israel",
     "unknown|||devops team lead",
     "unknown|||devops engineer \u2013 automation infrastructure",
     "unknown|||devops engineer kfar netter, israel",
@@ -595,6 +596,7 @@
     "torq|||torq \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd cloud finops engineer | tel aviv district ...|2026-03-01",
     "torq|||torq \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd cloud finops engineer | tel aviv district ...",
     "torq|||torq cloud finops engineer",
+    "torq|||senior software engineer- cloud infrastructure @ torq",
     "torq|||product manager - agentic ai @ torq",
     "torq|||devops engineer @ torq",
     "torq|||data engineering tech lead @ torq",
@@ -3599,7 +3601,9 @@
     "lenovo|||ai red platform team lead - ai security team": "2026-12-06T16:26:47.463618+00:00",
     "unknown|||senior software development engineer, machine learning": "2026-12-06T16:26:47.463618+00:00",
     "unknown|||senior red team ai security engineer": "2026-12-06T16:26:47.463618+00:00",
-    "medtronic|||ai engineer at medtronic israel": "2026-12-07T00:01:03.710532+00:00"
+    "medtronic|||ai engineer at medtronic israel": "2026-12-07T00:01:03.710532+00:00",
+    "unknown|||devops team lead tel aviv, israel": "2026-12-07T19:35:27.157231+00:00",
+    "torq|||senior software engineer- cloud infrastructure @ torq": "2026-12-07T19:35:27.157231+00:00"
   },
-  "updated": "2026-12-07T00:01:03.764449+00:00"
+  "updated": "2026-12-07T19:35:27.228399+00:00"
 }
