@@ -2823,8 +2823,8 @@ function toggleUserDropdown(e){e.stopPropagation();var d=document.getElementById
 document.addEventListener('click',function(){var d=document.getElementById('userDropdown');if(d)d.classList.remove('open');});
 
 // ===== DATA =====
-let LAST_UPDATED = "2026-12-12T00:06:33Z";
-let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15047, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 223, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 95, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 619, "error": ""}];
+let LAST_UPDATED = "2026-12-12T22:52:02Z";
+let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15011, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 35, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 64, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 2010, "error": ""}];
 let DEVELEAP_CUSTOMERS = ["Akamai","Alzai","Amsalem Tours","Apester","Aqua","Armo","Automarky","Beacon Security","Bluespine","Bond","BYON","Cal","Cellebrite","Cellosign","Checkin Travels","Checkpoint","Cibus","CitrusX","Cloudzone","Ctera","Curated-ai","CyberArk","CyberRidge","Cylus","DriveTech","Edwards","eXLGx","Ezbob","Flexor","Foretellix","Grain Finance","Hyp","Imagry","Infinpoint","Inuitive","Isracard","Jedify","Legion","Linx security","Matrix","Megureit","Mobileye","Monday.com","N2WS","Ness","NetNut","Networx","Nuvo cares","Odysight","OwlDuet","Per-me","Philips","Planet9","Plus500","PrettyDamnQuick","Proceed","ProofPoint","Puzzlesoft","R.R Systems","Redis","Redwood","RSI","Scytale","Sightec","Simplex3d","SkyCash","Solidus","Tactile","TailorMed","Transmit Security","Tufin","Vcita","Verifood","Vorlon","XMCyber","Zafran","Zerto","Zimark"];
 let DEVELEAP_PAST_CUSTOMERS = ["AppsFlyer","Autodesk","Blink Aid","BridgeOver","Carebox","Checkmarx","Civ Robotics","CurveTech","Elmodis","Empathy","Evogene","Fireblocks","Gloat","Harmonic","Hexagon","Honeywell","InfluenceAI","JFrog","Knostic","LedderTech","mPrest","NeoTech","Nintex","NSO","OwnPlay","Pillar Security","RapidAPI","Rapyd","Revelator","Sentrycs","Verbit","WalkMe"];
 
@@ -2833,7 +2833,7 @@ let ALL_JOBS = [
     "id": "04a1c029",
     "title": "FinOps Engineer",
     "subtitle": "FinOps Engineer Wiz, Inc. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and ...",
-    "company": "FinOps Engineer Wiz, Inc",
+    "company": "Unknown",
     "companyIndustry": "",
     "location": "Israel",
     "locationSlug": "israel",
@@ -2841,37 +2841,22 @@ let ALL_JOBS = [
     "sourceUrl": "https://il.indeed.com/viewjob?jk=9aa1e34ddeb91b47",
     "category": "finops",
     "posted": "2026-12-12",
-    "isNew": true,
+    "isNew": false,
     "isDeveleapCustomer": false,
     "isPastCustomer": false,
     "description": "FinOps Engineer Wiz, Inc. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and ...",
     "skills": [],
-    "stakeholders": [
-      {
-        "name": "Assaf Rappaport",
-        "title": "CEO & Co-Founder",
-        "linkedin": "https://www.linkedin.com/in/assafrappaport/",
-        "source": "LinkedIn",
-        "email": "assaf@wiz.io"
-      },
-      {
-        "name": "Roy Reznik",
-        "title": "Co-Founder, VP R&D",
-        "linkedin": "https://www.linkedin.com/in/roy-reznik-a8b822189/",
-        "source": "LinkedIn",
-        "email": "roy@wiz.io"
-      },
-      {
-        "name": "Arik Nemtsov",
-        "title": "Director of Engineering",
-        "linkedin": "https://www.linkedin.com/in/arik-nemtsov-b9516578/",
-        "source": "LinkedIn",
-        "email": "arik@wiz.io"
-      }
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=wiz.io&sz=128",
+    "stakeholders": [],
+    "logo": "",
     "ftsJobUrl": "",
-    "_first_seen": "2026-12-12"
+    "_first_seen": "2026-12-12",
+    "altSources": [
+      {
+        "source": "indeed",
+        "sourceUrl": "https://il.indeed.com/viewjob?jk=4640e0fe02660e19",
+        "title": "FinOps Engineer"
+      }
+    ]
   },
   {
     "id": "17557253",
@@ -2885,7 +2870,7 @@ let ALL_JOBS = [
     "sourceUrl": "https://www.wiz.io/careers/job/4726277006/:title?gh_jid=4726277006",
     "category": "finops",
     "posted": "2026-12-12",
-    "isNew": true,
+    "isNew": false,
     "isDeveleapCustomer": false,
     "isPastCustomer": false,
     "description": "Wiz - Tel Aviv. 0 days ago via Greenhouse API (active listing).",
@@ -2916,6 +2901,81 @@ let ALL_JOBS = [
     "logo": "https://www.google.com/s2/favicons?domain=wiz.io&sz=128",
     "ftsJobUrl": "",
     "_first_seen": "2026-12-12"
+  },
+  {
+    "id": "0bb42202",
+    "title": "Experienced Site Reliability Engineer (Cortex)",
+    "subtitle": "Experienced Site Reliability Engineer (Cortex). Palo Alto Networks. ·. 3.7. פרטי ... תיאור משרה מלא. Tel Aviv-Yafo, Israel Product Engineering Ref ID: JR-024401.",
+    "company": "Unknown",
+    "companyIndustry": "",
+    "location": "Tel Aviv",
+    "locationSlug": "tel-aviv",
+    "source": "indeed",
+    "sourceUrl": "https://il.indeed.com/viewjob?jk=1e318eec09e89193",
+    "category": "sre",
+    "posted": "2026-12-12",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "Experienced Site Reliability Engineer (Cortex). Palo Alto Networks. ·. 3.7. פרטי ... תיאור משרה מלא. Tel Aviv-Yafo, Israel Product Engineering Ref ID: JR-024401.",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-12"
+  },
+  {
+    "id": "532c567e",
+    "title": "Cyber Security Engineer",
+    "subtitle": "KPMG Israel is looking for a Cybersecurity Engineer to join our Cyber & Cloud Security team. The role combines hands-on cybersecurity work, cloud security, ...",
+    "company": "Unknown",
+    "companyIndustry": "",
+    "location": "Israel",
+    "locationSlug": "israel",
+    "source": "indeed",
+    "sourceUrl": "https://il.indeed.com/viewjob?jk=154c1c77c18a882d",
+    "category": "security",
+    "posted": "2026-12-12",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "KPMG Israel is looking for a Cybersecurity Engineer to join our Cyber & Cloud Security team. The role combines hands-on cybersecurity work, cloud security, ...",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-12"
+  },
+  {
+    "id": "ae7f5f0f",
+    "title": "DevOps Engineer",
+    "subtitle": "",
+    "company": "Natural Intelligence",
+    "companyIndustry": "",
+    "location": "Tel Aviv, Israel",
+    "locationSlug": "tel-aviv,-israel",
+    "source": "linkedin",
+    "sourceUrl": "https://www.linkedin.com/jobs/view/4342809696/",
+    "category": "devops",
+    "posted": "2026-12-12",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "",
+    "skills": [],
+    "stakeholders": [
+      {
+        "name": "Greg Lavender",
+        "title": "CTO & SVP",
+        "linkedin": "https://www.linkedin.com/in/greg-lavender-9539724/",
+        "source": "LinkedIn",
+        "email": ""
+      }
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=intel.com&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-12",
+    "_manual": true
   },
   {
     "id": "491196c3",
@@ -3081,37 +3141,6 @@ let ALL_JOBS = [
     "_first_seen": "2026-12-09"
   },
   {
-    "id": "790d603d",
-    "title": "Senior DevOps Engineer",
-    "subtitle": "",
-    "company": "AppCard",
-    "companyIndustry": "",
-    "location": "Hod HaSharon, Israel",
-    "locationSlug": "hod-hasharon,-israel",
-    "source": "linkedin",
-    "sourceUrl": "https://www.linkedin.com/jobs/view/4379860956/",
-    "category": "devops",
-    "posted": "2026-12-09",
-    "isNew": false,
-    "isDeveleapCustomer": false,
-    "isPastCustomer": false,
-    "description": "",
-    "skills": [],
-    "stakeholders": [
-      {
-        "name": "Yair Goldfinger",
-        "title": "CEO & Founder",
-        "linkedin": "https://www.linkedin.com/in/yairgoldfinger/",
-        "source": "LinkedIn",
-        "email": ""
-      }
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=appcard.com&sz=128",
-    "ftsJobUrl": "",
-    "_first_seen": "2026-12-09",
-    "_manual": true
-  },
-  {
     "id": "e2d8a950",
     "title": "MLOps Engineer",
     "subtitle": "MLOps Engineer Fundamental פרטי. Fundamental is an AI research lab pioneering the future of enterprise decision-making.",
@@ -3251,6 +3280,11 @@ let ALL_JOBS = [
       {
         "source": "indeed",
         "sourceUrl": "https://il.indeed.com/viewjob?jk=1870ffd541161ae9",
+        "title": "DevOps Engineer"
+      },
+      {
+        "source": "linkedin",
+        "sourceUrl": "https://www.linkedin.com/posts/danielsaraf_senior-ai-and-llm-solutions-software-engineer-activity-7532708225834749952-ysuZ",
         "title": "DevOps Engineer"
       }
     ]
@@ -3840,28 +3874,6 @@ let ALL_JOBS = [
     "_first_seen": "2026-12-04"
   },
   {
-    "id": "ae252633",
-    "title": "FinOps Engineer",
-    "subtitle": "As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared ...",
-    "company": "Unknown",
-    "companyIndustry": "",
-    "location": "Israel",
-    "locationSlug": "israel",
-    "source": "indeed",
-    "sourceUrl": "https://il.indeed.com/viewjob?jk=4640e0fe02660e19",
-    "category": "finops",
-    "posted": "2026-12-02",
-    "isNew": false,
-    "isDeveleapCustomer": false,
-    "isPastCustomer": false,
-    "description": "As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared ...",
-    "skills": [],
-    "stakeholders": [],
-    "logo": "",
-    "ftsJobUrl": "",
-    "_first_seen": "2026-12-02"
-  },
-  {
     "id": "cbb2baf9",
     "title": "Principal DevOps Engineer (Cortex)",
     "subtitle": "Principal DevOps Engineer (Cortex). Palo Alto Networks. ·. 3.7. פרטי המשרה. פרטי ... תיאור משרה מלא. Tel Aviv-Yafo, Israel Product Engineering Ref ID: JR-024983.",
@@ -4011,6 +4023,16 @@ let ALL_JOBS = [
       {
         "source": "linkedin",
         "sourceUrl": "https://www.linkedin.com/posts/orlevyy_are-you-a-product-manager-whos-always-a-activity-7531742642649509890-17Dc",
+        "title": "AI Engineer"
+      },
+      {
+        "source": "linkedin",
+        "sourceUrl": "https://www.linkedin.com/posts/sccn-ltd_hiring-ai-agenticai-activity-7533954000036093952-eQMj",
+        "title": "AI Engineer"
+      },
+      {
+        "source": "linkedin",
+        "sourceUrl": "https://www.linkedin.com/posts/nufargiladi_%D7%9E%D7%AA%D7%9C%D7%94%D7%91%D7%99%D7%9D-%D7%9E%D7%94%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%91%D7%99%D7%9F-ai-%D7%9E%D7%93%D7%A2-%D7%95%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%91%D7%95%D7%90%D7%95-activity-7535627098598760448-QT4Y",
         "title": "AI Engineer"
       }
     ]
