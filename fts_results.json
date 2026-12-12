@@ -9442,5 +9442,41 @@
     "_fts_author_title": "",
     "_fts_job_url": "",
     "_discovered_at": "2026-12-07T02:20:41Z"
+  },
+  {
+    "title": "AI Engineer",
+    "snippet": "We're hiring: AI Solutions Engineer (Agentic AI), Modi'in, hybrid. Full-time. Since 2024 SCCN runs an agentic AI operati",
+    "url": "https://www.linkedin.com/posts/sccn-ltd_hiring-ai-agenticai-activity-7533954000036093952-eQMj",
+    "company": "Unknown",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "Sccn Ltd",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/sccn-ltd/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-12T11:17:14Z"
+  },
+  {
+    "title": "AI Engineer",
+    "snippet": "We are recruiting in Israel across four profiles: • Senior Agentic AI Engineer: https://lnkd.in/drupwxHu • Principal Ful",
+    "url": "https://www.linkedin.com/posts/nufargiladi_%D7%9E%D7%AA%D7%9C%D7%94%D7%91%D7%99%D7%9D-%D7%9E%D7%94%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%91%D7%99%D7%9F-ai-%D7%9E%D7%93%D7%A2-%D7%95%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94-%D7%91%D7%95%D7%90%D7%95-activity-7535627098598760448-QT4Y",
+    "company": "Unknown",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/nufargiladi/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-12T11:17:14Z"
+  },
+  {
+    "title": "DevOps Engineer",
+    "snippet": "... Agentic AI and reinforcement learning efficiently on Kubernetes. If you enjoy solving distributed systems problems, ",
+    "url": "https://www.linkedin.com/posts/danielsaraf_senior-ai-and-llm-solutions-software-engineer-activity-7532708225834749952-ysuZ",
+    "company": "Unknown",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/danielsaraf/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-12T11:17:14Z"
   }
 ]
