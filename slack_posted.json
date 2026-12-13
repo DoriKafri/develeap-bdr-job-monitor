@@ -277,6 +277,7 @@
     "unknown|||senior/principal backend ai engineer (cortex xsiam)",
     "unknown|||senior strategic fp&a",
     "unknown|||senior staff site reliability engineer",
+    "unknown|||senior staff full stack engineer (cora ai - agentic platform)",
     "unknown|||senior staff devops engineer - cloud security",
     "unknown|||senior staff devops engineer (secure cloud access)",
     "unknown|||senior staff devops engineer",
@@ -359,6 +360,7 @@
     "unknown|||senior ai engineer, genai",
     "unknown|||senior ai engineer (genai)",
     "unknown|||senior ai engineer (cortex xsoar/xsiam)",
+    "unknown|||senior ai engineer (ai & innovation) hybrid \u2014 full time",
     "unknown|||senior ai engineer",
     "unknown|||senior ai backend engineer",
     "unknown|||senior / middle+ ai engineer",
@@ -393,6 +395,7 @@
     "unknown|||positions in israel",
     "unknown|||platform infrastructure & ai team leader",
     "unknown|||platform engineering manager, data security team",
+    "unknown|||platform engineering / devops",
     "unknown|||platform engineer - devops (cortex)",
     "unknown|||platform engineer",
     "unknown|||partner solutions engineer, israel",
@@ -1208,6 +1211,7 @@
     "lenovo|||platform engineer - ai security team",
     "lenovo|||devops engineer - ai security team",
     "lenovo|||ai red platform team lead - ai security team",
+    "lenovo|||ai engineer - ai for security team",
     "lendbuzz|||cloud engineer team lead",
     "lendbuzz|||cloud engineer",
     "lemonade|||senior backend engineer - platform",
@@ -1580,6 +1584,7 @@
     "datadog|ai|senior software engineer - ide ai experiences - llm ...",
     "datadoghq|||senior ai engineer - ai developer workflows @ datadog",
     "danet communications|||cloud engineer at danet communications",
+    "d fendsolutions|||senior ml & ai engineer",
     "d fendsolutions|||senior devops engineer",
     "d fendsolutions|||platform devops engineer",
     "cymulate||||job application for ai engineer at cymulate",
@@ -3609,7 +3614,12 @@
     "torq|||senior software engineer- cloud infrastructure @ torq": "2026-12-07T19:35:27.157231+00:00",
     "unknown|||ml ops engineer": "2026-12-08T18:57:15.235135+00:00",
     "finops engineer wiz, inc|||finops engineer": "2026-12-12T00:06:03.935766+00:00",
-    "unknown|||cyber security engineer": "2026-12-12T22:51:30.161713+00:00"
+    "unknown|||cyber security engineer": "2026-12-12T22:51:30.161713+00:00",
+    "unknown|||platform engineering / devops": "2026-12-13T22:29:27.438238+00:00",
+    "unknown|||senior ai engineer (ai & innovation) hybrid \u2014 full time": "2026-12-13T22:29:27.438238+00:00",
+    "lenovo|||ai engineer - ai for security team": "2026-12-13T22:29:27.438238+00:00",
+    "unknown|||senior staff full stack engineer (cora ai - agentic platform)": "2026-12-13T22:29:27.438238+00:00",
+    "d fendsolutions|||senior ml & ai engineer": "2026-12-13T22:29:27.438238+00:00"
   },
-  "updated": "2026-12-12T22:51:30.219070+00:00"
+  "updated": "2026-12-13T22:29:27.493973+00:00"
 }
