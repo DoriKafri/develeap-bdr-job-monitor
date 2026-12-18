@@ -9502,5 +9502,29 @@
     "_fts_author_title": "",
     "_fts_job_url": "",
     "_discovered_at": "2026-12-16T12:38:51Z"
+  },
+  {
+    "title": "AI Engineer at so it",
+    "snippet": "pitching a feature is pitching the what, so it needs a why first - that's the value. AI doesnt change that, just makes i",
+    "url": "https://www.linkedin.com/posts/naomidreifuss_everyones-been-talking-about-how-ai-is-changing-activity-7538255883655376897-1siJ",
+    "company": "so it",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/naomidreifuss/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-18T01:54:23Z"
+  },
+  {
+    "title": "AI Engineer at Israel",
+    "snippet": "... Israel needs a forward-looking defense infrastructure. We must think two steps ahead to build the systems that will ",
+    "url": "https://www.linkedin.com/posts/boaz-levy-742b32369_what-do-you-need-what-do-you-anticipate-activity-7538273058160111617-cEoi",
+    "company": "Israel",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "Boaz Levy",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/boaz-levy-742b32369/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-18T01:54:23Z"
   }
 ]
