@@ -2823,12 +2823,57 @@ function toggleUserDropdown(e){e.stopPropagation();var d=document.getElementById
 document.addEventListener('click',function(){var d=document.getElementById('userDropdown');if(d)d.classList.remove('open');});
 
 // ===== DATA =====
-let LAST_UPDATED = "2026-12-18T13:19:20Z";
-let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15055, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 230, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 33, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 2446, "error": ""}];
+let LAST_UPDATED = "2026-12-18T19:43:24Z";
+let SOURCE_HEALTH = [{"name": "DuckDuckGo", "status": "ok", "results": 0, "latency_ms": 15015, "error": ""}, {"name": "SerpAPI", "status": "ok", "results": 9, "latency_ms": 361, "error": ""}, {"name": "Google CSE", "status": "ok", "results": 0, "latency_ms": 51, "error": ""}, {"name": "Bing", "status": "no_key", "results": 0, "latency_ms": 0, "error": "BING_SEARCH_KEY not set"}, {"name": "Google Jobs", "status": "ok", "results": 0, "latency_ms": 1079, "error": ""}];
 let DEVELEAP_CUSTOMERS = ["Akamai","Alzai","Amsalem Tours","Apester","Aqua","Armo","Automarky","Beacon Security","Bluespine","Bond","BYON","Cal","Cellebrite","Cellosign","Checkin Travels","Checkpoint","Cibus","CitrusX","Cloudzone","Ctera","Curated-ai","CyberArk","CyberRidge","Cylus","DriveTech","Edwards","eXLGx","Ezbob","Flexor","Foretellix","Grain Finance","Hyp","Imagry","Infinpoint","Inuitive","Isracard","Jedify","Legion","Linx security","Matrix","Megureit","Mobileye","Monday.com","N2WS","Ness","NetNut","Networx","Nuvo cares","Odysight","OwlDuet","Per-me","Philips","Planet9","Plus500","PrettyDamnQuick","Proceed","ProofPoint","Puzzlesoft","R.R Systems","Redis","Redwood","RSI","Scytale","Sightec","Simplex3d","SkyCash","Solidus","Tactile","TailorMed","Transmit Security","Tufin","Vcita","Verifood","Vorlon","XMCyber","Zafran","Zerto","Zimark"];
 let DEVELEAP_PAST_CUSTOMERS = ["AppsFlyer","Autodesk","Blink Aid","BridgeOver","Carebox","Checkmarx","Civ Robotics","CurveTech","Elmodis","Empathy","Evogene","Fireblocks","Gloat","Harmonic","Hexagon","Honeywell","InfluenceAI","JFrog","Knostic","LedderTech","mPrest","NeoTech","Nintex","NSO","OwnPlay","Pillar Security","RapidAPI","Rapyd","Revelator","Sentrycs","Verbit","WalkMe"];
 
 let ALL_JOBS = [
+  {
+    "id": "ae252633",
+    "title": "FinOps Engineer",
+    "subtitle": "As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared ...",
+    "company": "Unknown",
+    "companyIndustry": "",
+    "location": "Israel",
+    "locationSlug": "israel",
+    "source": "indeed",
+    "sourceUrl": "https://il.indeed.com/viewjob?jk=4640e0fe02660e19",
+    "category": "finops",
+    "posted": "2026-12-18",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared ...",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-18"
+  },
+  {
+    "id": "491196c3",
+    "title": "DevOps Engineer",
+    "subtitle": "",
+    "company": "Unilink Ltd.",
+    "companyIndustry": "",
+    "location": "Holon, Israel",
+    "locationSlug": "holon,-israel",
+    "source": "linkedin",
+    "sourceUrl": "https://www.linkedin.com/jobs/view/4384850189/",
+    "category": "devops",
+    "posted": "2026-12-18",
+    "isNew": true,
+    "isDeveleapCustomer": false,
+    "isPastCustomer": false,
+    "description": "",
+    "skills": [],
+    "stakeholders": [],
+    "logo": "https://www.google.com/s2/favicons?domain=unilink.co.il&sz=128",
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-18",
+    "_manual": true
+  },
   {
     "id": "43315326",
     "title": "Senior Backend Engineer- Data Platform @ Transmit Security",
@@ -3351,7 +3396,8 @@ let ALL_JOBS = [
     "skills": [],
     "stakeholders": [],
     "logo": "https://www.google.com/s2/favicons?domain=soit.com&sz=128",
-    "ftsJobUrl": ""
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-14"
   },
   {
     "id": "5fa3259c",
@@ -3380,7 +3426,8 @@ let ALL_JOBS = [
       }
     ],
     "logo": "https://www.google.com/s2/favicons?domain=appliedmaterials.com&sz=128",
-    "ftsJobUrl": ""
+    "ftsJobUrl": "",
+    "_first_seen": "2026-12-14"
   },
   {
     "id": "eeaba12d",
@@ -3606,7 +3653,7 @@ let ALL_JOBS = [
     "id": "04a1c029",
     "title": "FinOps Engineer",
     "subtitle": "FinOps Engineer Wiz, Inc. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and ...",
-    "company": "Unknown",
+    "company": "FinOps Engineer Wiz, Inc",
     "companyIndustry": "",
     "location": "Israel",
     "locationSlug": "israel",
@@ -3619,8 +3666,30 @@ let ALL_JOBS = [
     "isPastCustomer": false,
     "description": "FinOps Engineer Wiz, Inc. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and ...",
     "skills": [],
-    "stakeholders": [],
-    "logo": "",
+    "stakeholders": [
+      {
+        "name": "Assaf Rappaport",
+        "title": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/assafrappaport/",
+        "source": "LinkedIn",
+        "email": "assaf@wiz.io"
+      },
+      {
+        "name": "Roy Reznik",
+        "title": "Co-Founder, VP R&D",
+        "linkedin": "https://www.linkedin.com/in/roy-reznik-a8b822189/",
+        "source": "LinkedIn",
+        "email": "roy@wiz.io"
+      },
+      {
+        "name": "Arik Nemtsov",
+        "title": "Director of Engineering",
+        "linkedin": "https://www.linkedin.com/in/arik-nemtsov-b9516578/",
+        "source": "LinkedIn",
+        "email": "arik@wiz.io"
+      }
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=wiz.io&sz=128",
     "ftsJobUrl": "",
     "_first_seen": "2026-12-12",
     "altSources": [
