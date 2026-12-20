@@ -210,6 +210,7 @@
     "unknown|||\u05de\u05e9\u05e8\u05d5\u05ea nvidia \u05d1",
     "unknown|||\u05de\u05e9\u05e8\u05d5\u05ea ebay \u05d1",
     "unknown|||\u05de\u05e0\u05d4\u05dc/\u05ea \u05de\u05d5\u05e6\u05e8 \u05d1\u05db\u05d9\u05e8/\u05d4, \u05e4\u05dc\u05d8\u05e4\u05d5\u05e8\u05de\u05ea \u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u2013 senior product",
+    "unknown|||\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea finops",
     "unknown|||\u05de\u05d4\u05e0\u05d3\u05e1 \u05d1\u05d9\u05e0\u05d4 \u05de\u05dc\u05d0\u05db\u05d5\u05ea\u05d9\u05ea \u05d9\u05d5\u05e6\u05e8\u05ea \u2013 associate generative ai engineer",
     "unknown|||\u05de\u05d3\u05e2\u05df/\u05d9\u05ea \u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u2013 data scientist",
     "unknown|||\u05d7\u05d9\u05e4\u05d5\u05e9 \u05de\u05e9\u05e8\u05d4 \u05dc\u05e4\u05d9 \u05ea\u05e4\u05e7\u05d9\u05d3: f",
@@ -1390,6 +1391,7 @@
     "genai productivity applications|||full stack engineer - genai productivity applications",
     "g2|||vulnerability management engineer @ g2",
     "full|||full-stack engineer (mid-level) \u2014 ai platform engineering",
+    "full job description|||devops engineer",
     "freightos||||jobs at freightos - comeet",
     "freightos||||jobs",
     "freightos|||jobs|2026-03-04",
@@ -1997,9 +1999,7 @@
     "about the role|||javascript security engineer",
     "about the role|||devops data infrastructure team leader",
     "about the role & team|||devops data infrastructure engineer",
-    "a tech company in canada|||devops engineer at a tech company in canada",
-    "a flexera company|||cloud cost management",
-    "2bcloud|||cost optimization engineer"
+    "a tech company in canada|||devops engineer at a tech company in canada"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -2676,9 +2676,7 @@
     "freelance|||backend engineer": "2026-03-10T17:26:42.843636+00:00",
     "loris|||senior backend engineer": "2026-03-10T17:26:42.843636+00:00",
     "jobgether|||senior backend engineer (remote from israel)": "2026-03-10T17:26:42.843636+00:00",
-    "2bcloud|||cost optimization engineer": "2026-03-10T17:26:42.843636+00:00",
     "umbrella|||cloud cost csm": "2026-03-10T17:26:42.843636+00:00",
-    "a flexera company|||cloud cost management": "2026-03-10T17:26:42.843636+00:00",
     "wsc sports|||cloud finops engineer": "2026-03-10T17:26:42.843636+00:00",
     "check point software|||cloud finops engineer": "2026-03-10T17:26:42.843636+00:00",
     "cato networks|||finops cloud engineer": "2026-03-10T17:26:42.843636+00:00",
@@ -3623,7 +3621,9 @@
     "d fendsolutions|||senior ml & ai engineer": "2026-12-13T22:29:27.438238+00:00",
     "appsflyer|||cloud security engineer @ appsflyer": "2026-12-15T02:09:10.434665+00:00",
     "riskified|||machine learning engineer @ riskified": "2026-12-16T03:06:12.720291+00:00",
-    "so it|||ai engineer at so it": "2026-12-18T13:18:52.638851+00:00"
+    "so it|||ai engineer at so it": "2026-12-18T13:18:52.638851+00:00",
+    "unknown|||\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea finops": "2026-12-20T12:51:45.857467+00:00",
+    "full job description|||devops engineer": "2026-12-20T12:51:45.857467+00:00"
   },
-  "updated": "2026-12-19T17:48:35.424853+00:00"
+  "updated": "2026-12-20T12:51:45.912618+00:00"
 }
