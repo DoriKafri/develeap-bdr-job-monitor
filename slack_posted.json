@@ -1392,6 +1392,7 @@
     "g2|||vulnerability management engineer @ g2",
     "full|||full-stack engineer (mid-level) \u2014 ai platform engineering",
     "full job description|||devops engineer",
+    "full job description|||ai engineer",
     "freightos||||jobs at freightos - comeet",
     "freightos||||jobs",
     "freightos|||jobs|2026-03-04",
@@ -1837,6 +1838,7 @@
     "bat|||production engineer",
     "axonius||||axonius careers",
     "axonius|||senior software engineer- data engineering @ axonius",
+    "axonius|||senior finops engineer @ axonius",
     "axonius|||senior devex/devops engineer @ axonius",
     "axonius|||senior devex (devops) engineer @ axonius",
     "axonius|||devops operations engineer @ axonius",
@@ -1997,9 +1999,7 @@
     "abra|data|abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
     "about the role|||senior full stack engineer, gen ai",
     "about the role|||javascript security engineer",
-    "about the role|||devops data infrastructure team leader",
-    "about the role & team|||devops data infrastructure engineer",
-    "a tech company in canada|||devops engineer at a tech company in canada"
+    "about the role|||devops data infrastructure team leader"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -3393,7 +3393,6 @@
     "every delivery practice|||devops engineer at every delivery practice": "2026-08-17T08:09:46.228334+00:00",
     "the next visible step|||ai engineer at the next visible step": "2026-08-17T08:09:46.228334+00:00",
     "unknown|||lead ai engineer 4c": "2026-08-18T09:46:28.562738+00:00",
-    "about the role & team|||devops data infrastructure engineer": "2026-08-19T14:00:28.256067+00:00",
     "valletta.software|||ai engineer at valletta.software": "2026-08-19T14:00:28.256067+00:00",
     "sentrycs|||devops engineer": "2026-08-19T17:42:01.769118+00:00",
     "unknown|||software engineer data platform ( cortex)": "2026-08-20T09:49:07.277851+00:00",
@@ -3595,7 +3594,6 @@
     "catonetworks|||senior platform engineer - ai security": "2026-11-22T22:17:59.641775+00:00",
     "stealth cyber startup|||stealth cyber startup-founding engineer \u2014 core team": "2026-11-24T18:19:33.384944+00:00",
     "nvidia|||site reliability engineer at nvidia": "2026-11-24T18:19:33.384944+00:00",
-    "a tech company in canada|||devops engineer at a tech company in canada": "2026-11-24T18:19:33.384944+00:00",
     "livekit|||ai engineer at livekit": "2026-11-24T18:19:33.384944+00:00",
     "leif.|||senior devops engineer - leif": "2026-11-25T17:58:14.526715+00:00",
     "free tier, pricing models & ...|||aws cloud economics explained | free tier, pricing models &": "2026-11-28T23:24:15.131025+00:00",
@@ -3623,7 +3621,9 @@
     "riskified|||machine learning engineer @ riskified": "2026-12-16T03:06:12.720291+00:00",
     "so it|||ai engineer at so it": "2026-12-18T13:18:52.638851+00:00",
     "unknown|||\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea finops": "2026-12-20T12:51:45.857467+00:00",
-    "full job description|||devops engineer": "2026-12-20T12:51:45.857467+00:00"
+    "full job description|||devops engineer": "2026-12-20T12:51:45.857467+00:00",
+    "full job description|||ai engineer": "2026-12-21T23:59:42.633663+00:00",
+    "axonius|||senior finops engineer @ axonius": "2026-12-21T23:59:42.633663+00:00"
   },
-  "updated": "2026-12-20T18:03:44.608329+00:00"
+  "updated": "2026-12-21T23:59:42.697813+00:00"
 }
