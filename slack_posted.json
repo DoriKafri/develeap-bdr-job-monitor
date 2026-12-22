@@ -744,6 +744,7 @@
     "sla-backed continuity|||ai engineer at sla-backed continuity",
     "skyers|||artificial intelligence engineer",
     "site reliability engineering|||google sre - site reliability engineering",
+    "similar|||devops engineer",
     "similarweb||||job application for applied research engineer at similarweb",
     "similarweb|||senior ops data engineer @ similarweb",
     "similarweb|||senior devops engineer @ similarweb",
@@ -1998,8 +1999,7 @@
     "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
     "abra|||abra data engineer | center district, israel",
     "abra|data|abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05",
-    "abra|data|abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
-    "about the role|||senior full stack engineer, gen ai"
+    "abra|data|abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ..."
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -3488,7 +3488,6 @@
     "unknown|||principal platform engineer - devops (cortex)": "2026-09-27T12:46:43.286246+00:00",
     "unknown|||machine learning software engineer": "2026-09-27T12:46:43.286246+00:00",
     "unknown|||senior software engineer (secure agentic ai - be'er sheva)": "2026-09-27T12:46:43.286246+00:00",
-    "about the role|||senior full stack engineer, gen ai": "2026-09-27T12:46:43.286246+00:00",
     "unknown|||javascript security engineer": "2026-09-27T12:46:43.286246+00:00",
     "unknown|||senior backend engineer": "2026-09-27T12:46:43.286246+00:00",
     "nice|||devops group leader @ nice": "2026-09-28T21:27:33.935108+00:00",
@@ -3623,7 +3622,8 @@
     "full job description|||ai engineer": "2026-12-21T23:59:42.633663+00:00",
     "axonius|||senior finops engineer @ axonius": "2026-12-21T23:59:42.633663+00:00",
     "unknown|||senior finops engineer": "2026-12-22T14:44:18.411091+00:00",
-    "nebius|||cloud engineer at nebius": "2026-12-22T14:44:18.411091+00:00"
+    "nebius|||cloud engineer at nebius": "2026-12-22T14:44:18.411091+00:00",
+    "similar|||devops engineer": "2026-12-22T21:19:12.090842+00:00"
   },
-  "updated": "2026-12-22T14:44:18.467541+00:00"
+  "updated": "2026-12-22T21:19:12.148696+00:00"
 }
