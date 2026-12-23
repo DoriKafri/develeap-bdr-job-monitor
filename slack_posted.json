@@ -443,6 +443,7 @@
     "unknown|||gen ai engineer (backend, genai)",
     "unknown|||gen ai",
     "unknown|||fullstack ai engineer",
+    "unknown|||forward deployed engineer, israel",
     "unknown|||forward deployed engineer, genai, google cloud",
     "unknown|||forward deployed engineer iii, genai, google cloud",
     "unknown|||finops engineer",
@@ -1998,8 +1999,7 @@
     "abra|||cloud & cyber security engineer",
     "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05",
     "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
-    "abra|||abra data engineer | center district, israel",
-    "abra|data|abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05"
+    "abra|||abra data engineer | center district, israel"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -3623,7 +3623,8 @@
     "unknown|||senior finops engineer": "2026-12-22T14:44:18.411091+00:00",
     "nebius|||cloud engineer at nebius": "2026-12-22T14:44:18.411091+00:00",
     "similar|||devops engineer": "2026-12-22T21:19:12.090842+00:00",
-    "akamai|||senior devops engineer at akamai": "2026-12-23T14:26:44.411161+00:00"
+    "akamai|||senior devops engineer at akamai": "2026-12-23T14:26:44.411161+00:00",
+    "unknown|||forward deployed engineer, israel": "2026-12-23T20:50:46.594405+00:00"
   },
-  "updated": "2026-12-23T14:26:44.436884+00:00"
+  "updated": "2026-12-23T20:50:46.663571+00:00"
 }
