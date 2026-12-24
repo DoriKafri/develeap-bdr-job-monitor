@@ -381,6 +381,7 @@
     "unknown|||principal/ senior backend & cloud engineer agentless (cortex",
     "unknown|||principal software engineer data platform (cortex)",
     "unknown|||principal platform engineer - devops (cortex)",
+    "unknown|||principal platform architect (f/m/d)",
     "unknown|||principal mlops engineer (cortex)",
     "unknown|||principal information security engineer",
     "unknown|||principal engineer software access team (cortex platform)",
@@ -1131,6 +1132,7 @@
     "millennium|||machine learning engineer",
     "millennium|||cloud engineer",
     "microsoft|||senior ai product manager - agentic edge ai",
+    "metlife|||senior ai & agentic security architect at metlife",
     "meta|||meta | production engineer(network) | rejected and",
     "meta|||meta network production engineer offer",
     "meta|||failed meta's production engineer (sre) interview",
@@ -1997,9 +1999,7 @@
     "abra|||data engineer | center district, israel ...",
     "abra|||data engineer | center district, israel",
     "abra|||cloud & cyber security engineer",
-    "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05",
-    "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
-    "abra|||abra data engineer | center district, israel"
+    "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -2345,7 +2345,6 @@
     "voyantis|||ai-native software engineer": "2026-03-04T00:00:00+00:00",
     "remedio|||jobs at remedio - comeet": "2026-03-01T00:00:00+00:00",
     "remedio|||jobs": "2026-03-01T00:00:00+00:00",
-    "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...": "2026-03-05T00:00:00+00:00",
     "abra|||data engineer | center district, israel": "2026-03-05T00:00:00+00:00",
     "kpmg|||generative ai engineer": "2026-03-04T00:00:00+00:00",
     "unknown|||mlops engineer": "2026-03-06T00:00:00+00:00",
@@ -2773,7 +2772,6 @@
     "team8|||team8- stealth cybersecurity startup- senior devops engineer": "2026-03-11T11:05:47.177092+00:00",
     "tel aviv ...|||beacon security sales engineer": "2026-03-11T11:05:47.177092+00:00",
     "elbit systems israel|||elbit systems israel devsecops engineer": "2026-03-11T12:00:33.332941+00:00",
-    "abra|||abra data engineer | center district, israel": "2026-03-11T12:00:33.332941+00:00",
     "commit|||commit finops engineer": "2026-03-11T12:00:33.332941+00:00",
     "unknown|||ai/agentic engineer": "2026-03-11T12:00:33.332941+00:00",
     "unknown|||ai engineer": "2026-03-11T12:00:33.332941+00:00",
@@ -3624,7 +3622,9 @@
     "nebius|||cloud engineer at nebius": "2026-12-22T14:44:18.411091+00:00",
     "similar|||devops engineer": "2026-12-22T21:19:12.090842+00:00",
     "akamai|||senior devops engineer at akamai": "2026-12-23T14:26:44.411161+00:00",
-    "unknown|||forward deployed engineer, israel": "2026-12-23T20:50:46.594405+00:00"
+    "unknown|||forward deployed engineer, israel": "2026-12-23T20:50:46.594405+00:00",
+    "unknown|||principal platform architect (f/m/d)": "2026-12-24T14:34:25.467484+00:00",
+    "metlife|||senior ai & agentic security architect at metlife": "2026-12-24T14:34:25.467484+00:00"
   },
-  "updated": "2026-12-23T20:50:46.663571+00:00"
+  "updated": "2026-12-24T14:34:25.497758+00:00"
 }
