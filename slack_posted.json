@@ -832,6 +832,7 @@
     "riskified|||senior ai engineer @ riskified",
     "riskified|||security engineer @ riskified",
     "riskified|||riskified site reliability engineering (sre)",
+    "riskified|||mlops engineer @ riskified",
     "riskified|||machine learning engineer @ riskified",
     "riskified|||it security engineer @ riskified",
     "riskified|||devsecops engineer @ riskified",
@@ -1998,8 +1999,7 @@
     "abra|||data engineer | center district, israel ...|2026-03-05",
     "abra|||data engineer | center district, israel ...",
     "abra|||data engineer | center district, israel",
-    "abra|||cloud & cyber security engineer",
-    "abra|||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...|2026-03-05"
+    "abra|||cloud & cyber security engineer"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -3624,7 +3624,8 @@
     "akamai|||senior devops engineer at akamai": "2026-12-23T14:26:44.411161+00:00",
     "unknown|||forward deployed engineer, israel": "2026-12-23T20:50:46.594405+00:00",
     "unknown|||principal platform architect (f/m/d)": "2026-12-24T14:34:25.467484+00:00",
-    "metlife|||senior ai & agentic security architect at metlife": "2026-12-24T14:34:25.467484+00:00"
+    "metlife|||senior ai & agentic security architect at metlife": "2026-12-24T14:34:25.467484+00:00",
+    "riskified|||mlops engineer @ riskified": "2026-12-27T13:54:40.989805+00:00"
   },
-  "updated": "2026-12-26T19:41:30.534950+00:00"
+  "updated": "2026-12-27T13:54:41.032638+00:00"
 }
