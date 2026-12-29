@@ -9694,5 +9694,29 @@
     "_fts_author_title": "",
     "_fts_job_url": "",
     "_discovered_at": "2026-12-29T03:49:04Z"
+  },
+  {
+    "title": "My team at My team at NVIDIA",
+    "snippet": "My team at NVIDIA (Auto-Ontology) is hiring a Senior AI Engineer! We're building an open-source toolkit that teaches AI ",
+    "url": "https://www.linkedin.com/posts/hila-raam_nvidia-aiengineering-hiring-activity-7538869143949885442-eDDS",
+    "company": "My team at NVIDIA",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "Hila Raam",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/hila-raam/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-29T19:23:53Z"
+  },
+  {
+    "title": "AI Engineer at D-Fend Solutions",
+    "snippet": "D-Fend Solutions is hiring: Senior ML & AI Engineer • Location: Raanana, Center District, Israel • Apply goes straight t",
+    "url": "https://www.linkedin.com/posts/aimlcareer_senior-ml-ai-engineer-at-d-fend-solutions-activity-7538469169781116929-D5MZ",
+    "company": "D-Fend Solutions",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/aimlcareer/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-29T19:23:53Z"
   }
 ]
