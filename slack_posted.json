@@ -1056,6 +1056,7 @@
     "nice|||cloud engineer",
     "nice|||cloud architect @ nice",
     "nice|||bi data engineer @ nice",
+    "nice|||ai engineer at nice",
     "nextta|||senior wireless core engineer (3gpp / cnf / telecom core) at",
     "nextta|||senior full\u2011stack & cloud/sre engineer (java/go + aws + devops",
     "nextta|||lead and senior wireless core engineer /devops at nextta",
@@ -1706,6 +1707,7 @@
     "clarivate|||development operations engineer",
     "clarityq agentic data analysis|||product analyst",
     "clalit innovation|||mlops engineer",
+    "civil society|||ai engineer at civil society",
     "ciso exchange on securing ai agents the executive push changes the pace completely. security|||ai engineer at ciso exchange on securing ai agents the executive push changes th",
     "cisco|||senior devops engineer - careers",
     "checkpoint||||senior finops engineer (25020)",
@@ -1997,9 +1999,7 @@
     "accenture|devops|careers - myworkdayjobs.com",
     "accenture|devops|careers",
     "abra||||data engineer | center district, israel ...",
-    "abra||||data engineer | center district, israel",
-    "abra||||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...",
-    "abra|||senior infrastructure engineer"
+    "abra||||data engineer | center district, israel"
   ],
   "first_seen": {
     "surecomp|devops|devops team lead": "2026-03-05T00:00:00+00:00",
@@ -2521,7 +2521,6 @@
     "bmc||||senior backend developer - (agentic ai, data innovation team)": "2026-03-06T00:00:00+00:00",
     "wiz||||solutions engineer, israel - careers": "2026-03-04T00:00:00+00:00",
     "earnix||||senior cloud engineer": "2026-03-04T00:00:00+00:00",
-    "abra||||abra \u05d2\u05d9\u05d5\u05e1 \u05e2\u05d5\u05d1\u05d3\u05d9\u05dd data engineer | center district, israel ...": "2026-03-05T00:00:00+00:00",
     "nvidia||||devops engineer - careers at nvidia": "2026-03-04T00:00:00+00:00",
     "jobgether||||senior sre devops engineer (remote from israel)": "2026-03-04T00:00:00+00:00",
     "shi||||finops analyst - myworkdayjobs.com": "2026-03-05T00:00:00+00:00",
@@ -2719,7 +2718,6 @@
     "comblack|||cloud engineer": "2026-03-10T18:31:39.338721+00:00",
     "lendbuzz|||cloud engineer": "2026-03-10T18:31:39.338721+00:00",
     "nice|||cloud engineer": "2026-03-10T18:31:39.338721+00:00",
-    "abra|||senior infrastructure engineer": "2026-03-10T18:31:39.338721+00:00",
     "axon pulse|||infrastructure engineer": "2026-03-10T18:31:39.338721+00:00",
     "remitly israel formerly rewire|||backend engineer - remitly israel (formerly rewire)": "2026-03-10T18:31:39.338721+00:00",
     "arborknot|||machine learning engineer": "2026-03-10T22:41:23.279728+00:00",
@@ -3626,7 +3624,9 @@
     "location|||staff devops engineer, apono": "2026-12-29T23:04:39.625492+00:00",
     "my team at nvidia|||my team at my team at nvidia": "2026-12-29T23:04:39.625492+00:00",
     "d-fend solutions|||ai engineer at d-fend solutions": "2026-12-29T23:04:39.625492+00:00",
-    "torq|||devops team lead @ torq": "2026-12-29T23:04:39.625492+00:00"
+    "torq|||devops team lead @ torq": "2026-12-29T23:04:39.625492+00:00",
+    "civil society|||ai engineer at civil society": "2026-12-31T22:45:19.211015+00:00",
+    "nice|||ai engineer at nice": "2026-12-31T22:45:19.211015+00:00"
   },
-  "updated": "2026-12-30T21:38:27.256966+00:00"
+  "updated": "2026-12-31T22:45:19.274626+00:00"
 }
