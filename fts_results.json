@@ -9766,5 +9766,41 @@
     "_fts_author_title": "",
     "_fts_job_url": "",
     "_discovered_at": "2026-12-30T15:26:57Z"
+  },
+  {
+    "title": "AI Engineer",
+    "snippet": "New oleh looking for a job? AI just made your network matter even more. A new MIT paper, Adversarial Hiring by Arjun Ram",
+    "url": "https://www.linkedin.com/posts/corylubin_adversarial-hiringpdf-activity-7541876650028720128-XJ9y",
+    "company": "Unknown",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/corylubin/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-31T09:39:50Z"
+  },
+  {
+    "title": "AI Product Owner at NICE",
+    "snippet": "Come work with me! NICE is hiring: AI Product Owner. Location: Israel - Raanana office. Check out this awesome opportuni",
+    "url": "https://www.linkedin.com/posts/lilach-zemach-1a50492_hiring-productmanagement-ai-activity-7540449248274718720-vQeo",
+    "company": "NICE",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "Lilach Zemach",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/lilach-zemach-1a50492/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-31T09:39:50Z"
+  },
+  {
+    "title": "AI Engineer",
+    "snippet": "... Israel, a tech hiring cycle now runs 45–60 days, up from about 30 two years ago. → AI engineer roles stay open longe",
+    "url": "https://www.linkedin.com/posts/evgenygolubov_aiengineering-cto-israelitech-activity-7540748113968394240-wpyz",
+    "company": "Unknown",
+    "_source_override": "linkedin_fts",
+    "_fts_author": "",
+    "_fts_author_linkedin": "https://www.linkedin.com/in/evgenygolubov/",
+    "_fts_author_title": "",
+    "_fts_job_url": "",
+    "_discovered_at": "2026-12-31T09:39:50Z"
   }
 ]
